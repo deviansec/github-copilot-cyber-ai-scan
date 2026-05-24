@@ -1,0 +1,83 @@
+# GitHub Repository Search Results
+Date: 2026-05-24T05:37:55.892617 UTC
+
+**Topics:** topic:cybersecurity language:Python, topic:machine-learning language:Python, topic:artificial-intelligence language:Python, topic:ai-learning language:Python
+
+- **[sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)** — ⭐ 83636
+  - Hunt down social media accounts by username across social networks
+- **[soxoj/maigret](https://github.com/soxoj/maigret)** — ⭐ 30090
+  - 🕵️‍♂️ Collect a dossier on a person by username from 3000+ sites
+- **[usestrix/strix](https://github.com/usestrix/strix)** — ⭐ 25566
+  - Open-source AI hackers to find and fix your app’s vulnerabilities.
+- **[SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent)** — ⭐ 19280
+  - SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024] 
+- **[smicallef/spiderfoot](https://github.com/smicallef/spiderfoot)** — ⭐ 17884
+  - SpiderFoot automates OSINT for threat intelligence and mapping your attack surface.
+- **[HunxByts/GhostTrack](https://github.com/HunxByts/GhostTrack)** — ⭐ 13297
+  - Useful tool to track location or mobile number
+- **[bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)** — ⭐ 10525
+  - 🛡️ Open-source and cloud-native Web Application Firewall (WAF)
+- **[aliasrobotics/cai](https://github.com/aliasrobotics/cai)** — ⭐ 8662
+  - Cybersecurity AI (CAI), the framework for AI Security
+- **[mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)** — ⭐ 7593
+  - 754 structured cybersecurity skills for AI agents · Mapped to 5 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND & NIST AI RMF · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 26 security domains · Apache 2.0
+- **[bee-san/pyWhat](https://github.com/bee-san/pyWhat)** — ⭐ 7221
+  - 🐸   Identify anything. pyWhat easily lets you identify emails, IP addresses, and more. Feed it a .pcap file or some text and it'll tell you what it is! 🧙‍♀️
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** — ⭐ 160911
+  - 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+- **[pytorch/pytorch](https://github.com/pytorch/pytorch)** — ⭐ 100145
+  - Tensors and Dynamic neural networks in Python with strong GPU acceleration
+- **[d2l-ai/d2l-zh](https://github.com/d2l-ai/d2l-zh)** — ⭐ 77954
+  - 《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。
+- **[OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)** — ⭐ 68006
+  - Financial data platform for analysts, quants and AI agents.
+- **[labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations)** — ⭐ 66803
+  - 🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠
+- **[scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn)** — ⭐ 66170
+  - scikit-learn: machine learning in Python
+- **[keras-team/keras](https://github.com/keras-team/keras)** — ⭐ 64087
+  - Deep Learning for humans
+- **[ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)** — ⭐ 57495
+  - Ultralytics YOLO 🚀
+- **[ultralytics/yolov5](https://github.com/ultralytics/yolov5)** — ⭐ 57420
+  - YOLOv5 🚀 in PyTorch > ONNX > CoreML > TFLite
+- **[ageitgey/face_recognition](https://github.com/ageitgey/face_recognition)** — ⭐ 56405
+  - The world's simplest facial recognition api for Python and the command line
+- **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** — ⭐ 184485
+  - AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.
+- **[hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)** — ⭐ 93323
+  - real time face swap and one-click video deepfake with only a single image
+- **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)** — ⭐ 74676
+  - 🙌 OpenHands: AI-Driven Development
+- **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** — ⭐ 50466
+  - 🧠「大模型」2小时完全从0训练64M的小参数LLM！Train a 64M-parameter LLM from scratch in just 2h!
+- **[XingangPan/DragGAN](https://github.com/XingangPan/DragGAN)** — ⭐ 35851
+  - Official Code for DragGAN (SIGGRAPH 2023)
+- **[explosion/spaCy](https://github.com/explosion/spaCy)** — ⭐ 33607
+  - 💫 Industrial-strength Natural Language Processing (NLP) in Python
+- **[facebookresearch/fairseq](https://github.com/facebookresearch/fairseq)** — ⭐ 32220
+  - Facebook AI Research Sequence-to-Sequence Toolkit written in Python.
+- **[Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning)** — ⭐ 31152
+  - Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.
+- **[feder-cr/Jobs_Applier_AI_Agent_AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk)** — ⭐ 29802
+  - AIHawk aims to easy job hunt process by automating the job application process. Utilizing artificial intelligence, it enables users to apply for multiple jobs in a tailored way.
+- **[alirezamika/evostra](https://github.com/alirezamika/evostra)** — ⭐ 273
+  - A fast Evolution Strategy implementation in Python
+- **[SYuan03/Skill-Anything](https://github.com/SYuan03/Skill-Anything)** — ⭐ 256
+  - Any source (PDF, video, web, audio, text) to interactive learning package with quizzes, flashcards and spaced repetition. One command, 12-section study guide.
+- **[pokerwars/pokerwars.io-starterbot-python](https://github.com/pokerwars/pokerwars.io-starterbot-python)** — ⭐ 44
+  - A starter bot written in python for the pokerwars.io platform. To play: pull this code, register on pokerwars.io, get your API token and play!
+- **[alirezamika/flappybird-es](https://github.com/alirezamika/flappybird-es)** — ⭐ 44
+  - An AI agent Learning to play Flappy Bird using Evolution Strategies and deep learning models.
+- **[Lee985-cmd/AI-30-Day-Challenge](https://github.com/Lee985-cmd/AI-30-Day-Challenge)** — ⭐ 20
+  - 🤖 零基础 AI 学习之路 | 30 天从小白到实战 | Python → 机器学习 → 深度学习 → Agent应用 → 项目实战  一个完整的 AI 入门教程，包含： 📚 30 天系统教程（费曼学习法·大白话讲解） 💻 9 个完整项目（图像分类·文本生成·目标检测·模型部署·AI客服·数据分析·智能投研·RAG·AutoGPT） 🎯 200+ 代码示例（可直接运行） 🆓 完全免费开源（MIT 许可证）  📖 配套教程：CSDN专栏 https://blog.csdn.net/m0_67081842 ⭐ 如果有帮助，欢迎 Star 支持！
+- **[mrorigo/agentic-deep-graph-reasoning](https://github.com/mrorigo/agentic-deep-graph-reasoning)** — ⭐ 14
+  - Agentic Deep Graph Reasoning Implementation
+- **[david-smejkal/wiki2txt](https://github.com/david-smejkal/wiki2txt)** — ⭐ 7
+  - A tool to extract plain (unformatted) multilingual / language-agnostic text, redirects, links and categories from wikipedia backups (dumps). Designed to prepare clean training data for AI Training / Machine Learning software.
+- **[maikksmt/mentoro-ai](https://github.com/maikksmt/mentoro-ai)** — ⭐ 4
+  - A platform for learning, understanding, and applying AI without the overwhelm.
+- **[isaccanedo/Genesis](https://github.com/isaccanedo/Genesis)** — ⭐ 3
+  - ☀ A generative world for general-purpose robotics & embodied AI learning
+- **[fahadabid545/ai-learning-hub](https://github.com/fahadabid545/ai-learning-hub)** — ⭐ 3
+  - This hub collects practical resources, projects, and learning paths to make learning AI less overwhelming and more hands on.
